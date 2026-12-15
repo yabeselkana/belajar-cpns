@@ -1,0 +1,11 @@
+.vendor/
+backend/target/
+backend/.env
+backend/.env.testing
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+*.log
+.tools/
+__pycache__/
+*.pyc

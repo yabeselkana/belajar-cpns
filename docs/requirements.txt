@@ -1,0 +1,817 @@
+# PROJECT: CPNS SMART LEARNING & MONITORING PLATFORM
+
+## 1. ROLE
+
+Bertindak sebagai Senior Full-Stack Developer, Software Architect, UI/UX Designer, Database Engineer, dan AI Engineer.
+
+Bangun aplikasi web profesional bernama **CPNS Smart Learning**.
+
+Aplikasi ini merupakan platform pembelajaran dan monitoring persiapan CPNS berbasis data dan Artificial Intelligence (AI).
+
+Tujuan utama aplikasi:
+
+1. Membantu peserta mempersiapkan ujian CPNS secara terstruktur.
+2. Memantau perkembangan belajar setiap peserta.
+3. Menyediakan latihan soal setiap hari.
+4. Menganalisis kemampuan TWK, TIU, dan TKP.
+5. Mengidentifikasi pola materi dan topik yang sering muncul pada ujian sebelumnya.
+6. Memberikan strategi belajar berdasarkan kelemahan peserta.
+7. Menyusun target nilai SKD sesuai formasi yang dituju.
+8. Mengukur kesiapan peserta menghadapi ujian.
+9. Memberikan rekomendasi materi yang harus diprioritaskan.
+
+Aplikasi harus benar-benar berfungsi, bukan hanya prototype atau dashboard statis.
+
+---
+
+## 2. TECHNOLOGY STACK
+
+Gunakan teknologi berikut:
+
+Backend:
+- Laravel (versi stabil terbaru yang kompatibel).
+- RESTful API.
+- Laravel Sanctum untuk autentikasi.
+- Laravel Queue untuk proses background.
+- Laravel Scheduler untuk jadwal latihan otomatis.
+- Laravel Policies dan Middleware untuk hak akses.
+
+Frontend:
+- React.js atau Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Recharts untuk visualisasi perkembangan.
+- Axios untuk komunikasi API.
+- React Query atau TanStack Query untuk pengelolaan data API.
+
+Database:
+- PostgreSQL.
+- Redis jika diperlukan untuk cache dan queue.
+
+AI:
+- OpenAI API.
+- AI harus dapat menganalisis materi, soal, jawaban, dan perkembangan peserta.
+- Gunakan structured JSON output agar hasil AI dapat disimpan dan diproses oleh backend.
+
+Arsitektur:
+- Frontend dan backend terpisah.
+- Semua komunikasi menggunakan API.
+- Validasi dilakukan di backend.
+- Gunakan pagination untuk data besar.
+- Gunakan database migration dan seeder.
+- Terapkan clean architecture secara proporsional.
+
+---
+
+## 3. USER ROLES
+
+Buat tiga jenis pengguna.
+
+### A. Super Admin
+Memiliki akses:
+- Mengelola seluruh pengguna.
+- Mengelola admin.
+- Mengelola bank soal.
+- Mengelola kategori materi.
+- Mengelola jadwal latihan.
+- Mengelola data instansi dan formasi.
+- Melihat seluruh statistik peserta.
+- Mengelola konfigurasi AI.
+- Mengelola sumber referensi.
+- Melihat laporan keseluruhan.
+
+### B. Mentor / Admin
+Memiliki akses:
+- Melihat peserta yang dibimbing.
+- Memantau perkembangan belajar.
+- Melihat hasil latihan.
+- Memberikan rekomendasi belajar.
+- Mengelola materi jika diberikan izin.
+- Melihat peserta yang tidak aktif.
+- Melihat peserta yang membutuhkan pendampingan.
+
+### C. Peserta
+Memiliki akses:
+- Dashboard pribadi.
+- Mengatur target CPNS.
+- Mengikuti latihan harian.
+- Membaca materi.
+- Mengikuti simulasi SKD.
+- Melihat hasil latihan.
+- Mendapatkan strategi belajar dari AI.
+- Melihat perkembangan kemampuan.
+
+---
+
+## 4. PERSONALIZED ONBOARDING
+
+Ketika peserta pertama kali mendaftar, tampilkan proses onboarding.
+
+Data yang perlu dikumpulkan:
+
+- Nama peserta.
+- Email.
+- Pendidikan terakhir.
+- Jurusan.
+- Instansi tujuan.
+- Formasi yang dilamar.
+- Jenis ujian yang dipersiapkan.
+- Target nilai SKD.
+- Tanggal perkiraan ujian jika tersedia.
+- Waktu belajar per hari.
+- Kemampuan awal TWK.
+- Kemampuan awal TIU.
+- Kemampuan awal TKP.
+- Riwayat latihan jika ada.
+
+Setelah onboarding selesai, sistem harus membuat profil belajar peserta.
+
+Contoh:
+
+Target SKD: 430
+TWK: 120
+TIU: 150
+TKP: 160
+Waktu belajar: 1 jam per hari.
+
+Sistem menyusun strategi belajar berdasarkan kondisi tersebut.
+
+Jangan menggunakan satu strategi yang sama untuk semua peserta.
+
+---
+
+## 5. DASHBOARD PESERTA
+
+Buat dashboard yang informatif dan modern.
+
+Tampilkan:
+
+- Target nilai SKD.
+- Nilai latihan terakhir.
+- Nilai tertinggi.
+- Rata-rata nilai.
+- Persentase penyelesaian materi.
+- Total soal yang sudah dikerjakan.
+- Akurasi jawaban.
+- Streak belajar.
+- Total jam belajar.
+- Grafik perkembangan nilai.
+- Kemampuan TWK.
+- Kemampuan TIU.
+- Kemampuan TKP.
+- Rekomendasi belajar hari ini.
+- Jadwal latihan berikutnya.
+
+Buat indikator kesiapan ujian berdasarkan performa latihan.
+
+Jangan menyatakan peserta pasti lulus hanya berdasarkan skor simulasi.
+
+---
+
+## 6. SISTEM MATERI CPNS
+
+Buat kurikulum belajar berdasarkan tiga kategori utama SKD.
+
+### A. TWK — Tes Wawasan Kebangsaan
+
+Buat kategori:
+
+1. Pancasila.
+2. UUD 1945.
+3. Bhinneka Tunggal Ika.
+4. NKRI.
+5. Sejarah nasional.
+6. Nasionalisme.
+7. Integritas.
+8. Bela negara.
+9. Pilar kebangsaan.
+10. Sistem pemerintahan Indonesia.
+11. Hak dan kewajiban warga negara.
+12. Lembaga negara.
+13. Perkembangan ketatanegaraan.
+
+Setiap materi harus memiliki:
+- Penjelasan.
+- Ringkasan.
+- Poin penting.
+- Contoh penerapan.
+- Latihan soal.
+- Pembahasan.
+
+### B. TIU — Tes Intelegensia Umum
+
+Buat kategori:
+
+1. Kemampuan verbal.
+2. Analogi.
+3. Silogisme.
+4. Analisis pernyataan.
+5. Numerik.
+6. Aritmetika.
+7. Deret angka.
+8. Perbandingan kuantitatif.
+9. Soal cerita matematika.
+10. Figural.
+11. Analisis gambar.
+12. Penalaran logis.
+
+Setiap kategori memiliki:
+- Teori.
+- Rumus.
+- Trik pengerjaan.
+- Contoh soal.
+- Tingkat kesulitan.
+- Pembahasan langkah demi langkah.
+
+### C. TKP — Tes Karakteristik Pribadi
+
+Buat kategori:
+
+1. Pelayanan publik.
+2. Jejaring kerja.
+3. Sosial budaya.
+4. Teknologi informasi dan komunikasi.
+5. Profesionalisme.
+6. Integritas.
+7. Kerja sama.
+8. Adaptasi.
+9. Pengambilan keputusan.
+10. Orientasi hasil.
+
+Setiap soal harus memiliki:
+- Lima pilihan jawaban.
+- Bobot nilai sesuai sumber atau aturan yang digunakan.
+- Pembahasan setiap pilihan.
+- Penjelasan mengapa suatu pilihan lebih tepat.
+
+Jangan membuat bobot nilai TKP secara sembarangan. Gunakan aturan resmi yang relevan dengan periode seleksi.
+
+---
+
+## 7. INTELLIGENT QUESTION ANALYSIS
+
+Ini adalah salah satu fitur paling penting.
+
+Bangun sistem analisis soal CPNS berbasis data historis.
+
+Tujuannya adalah mengetahui:
+
+- Materi apa yang paling sering muncul.
+- Materi apa yang sering diujikan.
+- Materi yang memiliki pola berulang.
+- Materi yang mengalami perubahan pola.
+- Materi yang mulai jarang muncul.
+- Topik yang perlu mendapatkan prioritas belajar.
+
+Sistem harus memiliki fitur:
+
+### A. Historical Question Analysis
+
+Simpan data soal berdasarkan:
+
+- Tahun ujian.
+- Kategori TWK/TIU/TKP.
+- Subkategori.
+- Topik.
+- Tingkat kesulitan.
+- Sumber soal.
+- Jenis pola soal.
+
+Hitung:
+
+- Frekuensi kemunculan topik.
+- Persentase berdasarkan kumpulan soal yang tersedia.
+- Perubahan frekuensi antarperiode.
+- Tren topik.
+- Tingkat penguasaan peserta pada topik tersebut.
+
+### B. Topic Priority Engine
+
+Buat algoritma yang memberikan prioritas belajar.
+
+Contoh:
+
+Pancasila:
+- Frekuensi historis: tinggi.
+- Penguasaan peserta: rendah.
+- Prioritas belajar: sangat tinggi.
+
+Deret angka:
+- Frekuensi historis: tinggi.
+- Penguasaan peserta: sedang.
+- Prioritas belajar: tinggi.
+
+Materi lainnya dihitung dengan pendekatan serupa.
+
+Gunakan kombinasi:
+- Frekuensi historis.
+- Tren periode.
+- Tingkat kesulitan.
+- Kelemahan peserta.
+- Tingkat kepentingan materi.
+
+### C. Prediction Engine
+
+Buat fitur analisis kemungkinan materi yang perlu dipelajari pada periode ujian mendatang.
+
+PENTING:
+- Jangan mengklaim mengetahui soal yang akan keluar.
+- Jangan menganggap frekuensi historis sebagai jaminan soal akan muncul.
+- Tampilkan skor prioritas atau estimasi berdasarkan data yang tersedia.
+- Tampilkan jumlah sampel dan periode sumber data.
+- Berikan tingkat kepercayaan analisis.
+- Jika data tidak cukup, tampilkan bahwa hasil belum dapat disimpulkan.
+
+Bedakan secara jelas antara:
+1. Materi yang sering muncul berdasarkan data historis.
+2. Materi yang sedang menjadi tren.
+3. Materi yang direkomendasikan untuk dipelajari.
+4. Prediksi berbasis model yang masih memiliki ketidakpastian.
+
+---
+
+## 8. DAILY LEARNING PROGRAM
+
+Bangun sistem latihan otomatis setiap hari.
+
+Setiap peserta mendapatkan jadwal belajar yang berbeda berdasarkan:
+- Target skor.
+- Kemampuan awal.
+- Hasil latihan.
+- Waktu belajar harian.
+- Materi yang belum dikuasai.
+
+Contoh jadwal untuk peserta dengan waktu belajar 60 menit:
+
+Senin:
+- 20 menit TWK.
+- 20 menit TIU.
+- 20 menit TKP.
+
+Selasa:
+- 20 menit TWK.
+- 20 menit TIU.
+- 20 menit TKP.
+
+Rabu:
+- Evaluasi materi.
+- Latihan soal.
+- Pembahasan kesalahan.
+
+Jadwal harus dinamis dan tidak hanya berulang dengan pola yang sama.
+
+Fitur:
+- Daily learning task.
+- Daily question challenge.
+- Target soal harian.
+- Timer belajar.
+- Reminder.
+- Streak belajar.
+- Progress harian.
+- Riwayat penyelesaian.
+
+Peserta bisa menandai tugas sebagai selesai setelah menyelesaikan aktivitas yang sesuai.
+
+Sistem tidak boleh menganggap materi sudah dikuasai hanya karena peserta membuka halaman.
+
+---
+
+## 9. QUESTION BANK
+
+Bangun bank soal yang dapat dikelola admin.
+
+Setiap soal mempunyai:
+
+- Pertanyaan.
+- Kategori.
+- Subkategori.
+- Pilihan jawaban.
+- Kunci jawaban.
+- Pembahasan.
+- Sumber referensi.
+- Tahun.
+- Tingkat kesulitan.
+- Tag materi.
+- Status verifikasi.
+
+Fitur:
+- Random question.
+- Filter kategori.
+- Filter tingkat kesulitan.
+- Pencarian soal.
+- Bookmark soal.
+- Soal yang pernah dikerjakan.
+- Soal yang sering salah.
+- Soal favorit.
+- Riwayat jawaban.
+
+Hindari soal duplikat.
+
+Soal hasil AI harus melalui proses validasi sebelum dimasukkan sebagai soal resmi dalam bank soal.
+
+Jangan mengklaim soal buatan AI sebagai soal asli ujian CPNS.
+
+---
+
+## 10. DAILY PRACTICE SYSTEM
+
+Setiap hari peserta mendapatkan latihan.
+
+Buat tiga jenis latihan:
+
+A. Quick Practice
+- 10 soal.
+- Waktu singkat.
+- Fokus satu kategori.
+
+B. Daily Challenge
+- 30 soal.
+- Campuran TWK, TIU, TKP.
+- Mengikuti kemampuan peserta.
+
+C. Full SKD Simulation
+- Simulasi sesuai struktur dan ketentuan resmi yang berlaku pada periode seleksi.
+- Timer.
+- Sistem penilaian.
+- Hasil akhir.
+- Evaluasi lengkap.
+
+Setelah latihan selesai, tampilkan:
+
+- Jumlah jawaban benar.
+- Jumlah jawaban salah.
+- Jumlah tidak dijawab.
+- Nilai setiap kategori.
+- Waktu pengerjaan.
+- Materi yang paling lemah.
+- Rekomendasi materi berikutnya.
+
+Sistem harus menghitung nilai mengikuti aturan resmi periode seleksi yang dipilih, bukan menggunakan angka tetap yang belum diverifikasi.
+
+---
+
+## 11. AI PERSONAL STUDY STRATEGY
+
+Integrasikan AI untuk membuat strategi belajar personal.
+
+AI menerima data:
+
+- Target skor.
+- Nilai latihan sebelumnya.
+- Kategori terlemah.
+- Materi yang belum dikuasai.
+- Jumlah soal yang telah dikerjakan.
+- Waktu belajar.
+- Riwayat kesalahan.
+- Perkembangan mingguan.
+
+AI menghasilkan:
+
+1. Evaluasi kemampuan.
+2. Rekomendasi materi.
+3. Jadwal belajar berikutnya.
+4. Target latihan harian.
+5. Strategi meningkatkan nilai.
+6. Rekomendasi pengulangan materi.
+7. Analisis risiko belum mencapai target.
+
+Contoh:
+
+"Nilai TIU kamu masih rendah dibandingkan target. Kesalahan terbanyak berada pada deret angka dan silogisme. Untuk tiga hari ke depan, prioritaskan kedua materi tersebut dengan latihan bertahap."
+
+AI harus menggunakan data aktual peserta dari database.
+
+Jangan memberikan rekomendasi generik tanpa mempertimbangkan performa peserta.
+
+---
+
+## 12. WEAKNESS DETECTION
+
+Buat sistem pendeteksi kelemahan otomatis.
+
+Contoh:
+
+Peserta telah mengerjakan:
+- 50 soal TWK.
+- 60 soal TIU.
+- 50 soal TKP.
+
+Hasil analisis:
+
+TWK:
+- Pancasila: 80%.
+- UUD 1945: 65%.
+- Sejarah: 40%.
+
+TIU:
+- Numerik: 35%.
+- Verbal: 70%.
+- Figural: 85%.
+
+TKP:
+- Pelayanan publik: 75%.
+- Jejaring kerja: 60%.
+- Sosial budaya: 80%.
+
+Sistem secara otomatis menentukan materi yang harus dipelajari terlebih dahulu.
+
+Perhatikan juga jumlah sampel. Jangan menyimpulkan kemampuan hanya dari satu atau dua soal.
+
+---
+
+## 13. PROGRESS MONITORING ADMIN
+
+Admin harus mempunyai dashboard monitoring seluruh peserta.
+
+Tampilkan:
+- Total peserta.
+- Peserta aktif.
+- Peserta tidak aktif.
+- Rata-rata nilai.
+- Peserta dengan perkembangan tertinggi.
+- Peserta yang nilainya menurun.
+- Peserta yang belum mencapai target.
+- Peserta yang tidak menyelesaikan latihan harian.
+
+Admin dapat membuka profil peserta dan melihat:
+
+- Target nilai.
+- Riwayat belajar.
+- Riwayat ujian.
+- Nilai setiap kategori.
+- Grafik perkembangan.
+- Materi yang dikuasai.
+- Materi yang belum dikuasai.
+- Aktivitas harian.
+- Rekomendasi AI.
+
+Buat fitur laporan mingguan dan bulanan.
+
+---
+
+## 14. OFFICIAL CPNS REFERENCE CENTER
+
+Bangun pusat referensi resmi.
+
+Sistem harus dapat mengelola referensi dari:
+
+- BKN.
+- Kementerian PANRB.
+- SSCASN.
+- Peraturan resmi seleksi CPNS.
+- Kisi-kisi dan ketentuan resmi.
+- Dokumen materi yang dapat dipertanggungjawabkan.
+
+Setiap referensi memiliki:
+- Judul.
+- URL sumber.
+- Tanggal publikasi.
+- Tahun seleksi.
+- Kategori.
+- Status verifikasi.
+- Tanggal pembaruan.
+
+AI harus memprioritaskan sumber resmi dan membedakan aturan terbaru dengan aturan seleksi tahun sebelumnya.
+
+Jangan membuat informasi tentang passing grade, jumlah soal, durasi ujian, atau sistem penilaian tanpa sumber yang jelas.
+
+---
+
+## 15. DATABASE DESIGN
+
+Rancang database yang scalable.
+
+Minimal tabel:
+
+- users
+- roles
+- participant_profiles
+- institutions
+- formations
+- exam_periods
+- subjects
+- topics
+- materials
+- questions
+- question_options
+- question_sources
+- question_tags
+- practice_sessions
+- participant_answers
+- exam_results
+- learning_plans
+- daily_learning_tasks
+- learning_progress
+- topic_performance
+- bookmarks
+- study_streaks
+- notifications
+- ai_analyses
+- historical_question_statistics
+- official_references
+- audit_logs
+
+Gunakan foreign key, index, relasi, timestamps, dan soft delete jika diperlukan.
+
+Buat ERD sebelum implementasi.
+
+---
+
+## 16. UI/UX DESIGN
+
+Desain aplikasi harus modern, profesional, bersih, dan mudah digunakan.
+
+Referensi gaya:
+- SaaS dashboard.
+- Educational technology platform.
+- Modern learning management system.
+
+Gunakan:
+- Sidebar navigation.
+- Responsive dashboard.
+- Card statistik.
+- Grafik perkembangan.
+- Progress bar.
+- Kalender belajar.
+- Tabel peserta.
+- Filter dan pencarian.
+- Loading state.
+- Empty state.
+- Error state.
+- Toast notification.
+
+Halaman utama peserta:
+
+1. Dashboard.
+2. Program Belajar.
+3. Materi.
+4. Latihan Harian.
+5. Simulasi SKD.
+6. Analisis Kemampuan.
+7. Strategi AI.
+8. Riwayat Ujian.
+9. Profil.
+
+Halaman admin:
+
+1. Dashboard.
+2. Manajemen Peserta.
+3. Bank Soal.
+4. Materi.
+5. Statistik Soal.
+6. Analisis Peserta.
+7. Manajemen Kurikulum.
+8. Referensi.
+9. Pengaturan AI.
+
+Pastikan tampilan mobile dan desktop optimal.
+
+---
+
+## 17. SECURITY
+
+Implementasikan:
+
+- Authentication.
+- Authorization.
+- Role-based access control.
+- API validation.
+- Rate limiting.
+- Secure password hashing.
+- Protection against SQL injection.
+- XSS protection.
+- CSRF protection sesuai arsitektur.
+- Secure API key management.
+- Audit log.
+- Backup database.
+
+Peserta tidak boleh dapat mengakses data peserta lainnya.
+
+Kunci jawaban tidak boleh dikirim ke frontend sebelum peserta menyelesaikan latihan.
+
+---
+
+## 18. REPORTING & ANALYTICS
+
+Buat laporan:
+
+- Perkembangan nilai harian.
+- Perkembangan nilai mingguan.
+- Perkembangan nilai bulanan.
+- Statistik kategori.
+- Statistik subkategori.
+- Materi paling sering salah.
+- Materi paling dikuasai.
+- Waktu rata-rata pengerjaan.
+- Persentase target tercapai.
+
+Sediakan export PDF dan Excel untuk admin.
+
+---
+
+## 19. TESTING
+
+Buat testing untuk:
+
+- Authentication.
+- Role permissions.
+- API endpoints.
+- Question management.
+- Score calculation.
+- Daily learning generation.
+- Progress tracking.
+- AI analysis.
+- Admin monitoring.
+
+Pastikan semua fitur yang tampil di frontend terhubung ke backend.
+
+Jangan menggunakan dummy data sebagai pengganti fitur yang seharusnya berfungsi.
+
+Seeder boleh menyediakan data demonstrasi yang jelas ditandai sebagai data contoh.
+
+---
+
+## 20. DEVELOPMENT EXECUTION
+
+Jangan membangun seluruh sistem sekaligus tanpa perencanaan.
+
+Kerjakan secara bertahap.
+
+PHASE 1 — FOUNDATION
+- Project setup.
+- Database architecture.
+- Authentication.
+- Role management.
+- API architecture.
+- UI foundation.
+
+PHASE 2 — CORE LEARNING
+- Materi.
+- Kategori.
+- Bank soal.
+- Latihan harian.
+- Simulasi ujian.
+- Penilaian otomatis.
+
+PHASE 3 — MONITORING
+- Dashboard peserta.
+- Dashboard admin.
+- Progress tracking.
+- Riwayat latihan.
+- Statistik kemampuan.
+
+PHASE 4 — INTELLIGENCE
+- Analisis historis soal.
+- Topic priority engine.
+- Weakness detection.
+- AI learning strategy.
+- Daily learning generator.
+
+PHASE 5 — OPTIMIZATION
+- Notification.
+- Reporting.
+- Security audit.
+- Performance optimization.
+- Automated tests.
+
+Setiap fase harus memiliki:
+- Daftar pekerjaan.
+- File yang dibuat.
+- Database migration.
+- API endpoint.
+- Frontend integration.
+- Testing.
+- Dokumentasi.
+
+Jangan lanjut ke fase berikutnya jika fungsi utama fase sebelumnya belum berjalan.
+
+---
+
+## FINAL REQUIREMENTS
+
+Saya ingin hasil akhirnya merupakan aplikasi CPNS Smart Learning yang benar-benar dapat digunakan oleh banyak peserta.
+
+Prioritas utama:
+
+1. Akurasi soal dan materi.
+2. Strategi belajar yang personal.
+3. Latihan setiap hari.
+4. Analisis pola soal berdasarkan data historis.
+5. Monitoring perkembangan peserta.
+6. Integrasi AI yang menggunakan data nyata.
+7. Dashboard yang mudah dipahami.
+8. Backend dan frontend terintegrasi penuh.
+
+Sebelum coding:
+- Analisis kebutuhan.
+- Buat arsitektur sistem.
+- Buat ERD.
+- Buat API specification.
+- Buat struktur folder.
+- Buat roadmap implementasi.
+
+Setelah itu mulai implementasi secara bertahap.
+
+Jadilah developer yang kritis. Jangan hanya mengikuti instruksi secara literal. Jika ada desain database, algoritma penilaian, atau pendekatan teknis yang kurang tepat, berikan alternatif yang lebih baik.
+
+Jangan mengarang data historis CPNS, prediksi soal, atau peraturan resmi. Semua analisis harus dapat ditelusuri ke sumber dan data yang digunakan.

@@ -1,0 +1,1177 @@
+[
+  {
+    "subject": "TWK",
+    "slug": "pancasila",
+    "title": "Pancasila: nilai dan penerapan",
+    "summary": "Bedakan nilai dasar dengan tindakan nyata dalam situasi kerja.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Pelajari hubungan nilai ketuhanan, kemanusiaan, persatuan, permusyawaratan, dan keadilan. Soal situasional menuntut alasan tindakan: siapa yang dilindungi, bagaimana keputusan dibuat, dan apakah hasilnya memperlakukan orang secara layak. Satu tindakan dapat mencerminkan beberapa sila; pilih aspek yang paling langsung menjawab fokus pertanyaan."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Gunakan urutan: tentukan masalah, identifikasi pihak terdampak, cocokkan tindakan dengan nilai, lalu singkirkan pilihan yang memaksakan kehendak atau membedakan hak. Musyawarah membutuhkan kesempatan menyampaikan pendapat dan tanggung jawab atas hasilnya; bukan sekadar voting tanpa pembahasan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Tim berbeda pendapat mengenai jadwal layanan. Ketua mengundang semua anggota menjelaskan kendala, mencari kesepakatan yang menjaga akses warga, lalu membagi tanggung jawab. Fokus permusyawaratan terletak pada proses pengambilan keputusan yang melibatkan anggota."
+      }
+    ],
+    "mistakes": [
+      "Menghafal nomor sila tanpa memahami konteks.",
+      "Menganggap keputusan mayoritas selalu membenarkan diskriminasi."
+    ],
+    "quiz": {
+      "prompt": "Manakah tindakan yang paling mencerminkan permusyawaratan dalam rapat tim?",
+      "options": [
+        "Ketua memutuskan tanpa mendengar anggota.",
+        "Membahas usulan semua anggota untuk mencari kesepakatan bersama.",
+        "Mengikuti anggota yang paling senior tanpa alasan.",
+        "Menunda semua keputusan tanpa batas.",
+        "Memaksakan pendapat kelompok terbesar tanpa diskusi."
+      ],
+      "answer": 1,
+      "explanation": "Pilihan kedua memberi ruang pendapat dan pencarian kesepakatan. Perhatikan proses, bukan hanya siapa yang menang."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      },
+      {
+        "title": "UUD NRI Tahun 1945 — JDIH DPR",
+        "url": "https://jdih.dpr.go.id/index/uu1945",
+        "year": null
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "uud-1945",
+    "title": "UUD 1945 dan lembaga negara",
+    "summary": "Pahami fungsi lembaga, pembagian kewenangan, serta hak konstitusional.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Mulai dari peta kekuasaan: pembentukan undang-undang, pelaksanaan pemerintahan, dan kekuasaan kehakiman. Untuk setiap lembaga, catat kewenangan yang dinyatakan konstitusi, objek kewenangan, dan hubungannya dengan lembaga lain. Bedakan ketentuan UUD dari pengaturan rinci dalam undang-undang."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Saat membaca kasus, cari kata kerja kewenangan: mengubah UUD, membentuk undang-undang, menguji undang-undang, atau menguji peraturan di bawah undang-undang. Gunakan teks UUD pada referensi untuk memastikan pasangan lembaga dan objeknya. Jangan menyamakan semua jenis pengujian peraturan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Pasal 24C UUD 1945 menempatkan pengujian undang-undang terhadap UUD pada Mahkamah Konstitusi. Itu berbeda dari pengujian peraturan di bawah undang-undang terhadap undang-undang yang menjadi kewenangan Mahkamah Agung menurut Pasal 24A."
+      }
+    ],
+    "mistakes": [
+      "Menukar objek pengujian MK dan MA.",
+      "Mengandalkan ringkasan tanpa membaca bunyi pasal."
+    ],
+    "quiz": {
+      "prompt": "Lembaga yang menguji undang-undang terhadap UUD 1945 adalah…",
+      "options": [
+        "DPR",
+        "MPR",
+        "Mahkamah Konstitusi",
+        "BPK",
+        "Komisi Yudisial"
+      ],
+      "answer": 2,
+      "explanation": "Objek pengujiannya adalah undang-undang terhadap UUD, sehingga kewenangannya berada pada MK (Pasal 24C)."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      },
+      {
+        "title": "UUD NRI Tahun 1945 — JDIH DPR",
+        "url": "https://jdih.dpr.go.id/index/uu1945",
+        "year": null
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "nasionalisme",
+    "title": "Nasionalisme dan kepentingan publik",
+    "summary": "Gunakan kepentingan bersama tanpa mengabaikan hak individu.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Nasionalisme dalam pelayanan tampak melalui tanggung jawab kepada masyarakat dan penghormatan terhadap keberagaman warga. Kepentingan nasional tidak identik dengan kepentingan pribadi, kelompok, atau atasan. Tindakan yang mencintai negara tetap perlu dapat dipertanggungjawabkan melalui hukum dan penghormatan hak."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Identifikasi apakah pilihan menjaga layanan bagi semua warga, memelihara persatuan, dan menghindari keuntungan kelompok. Nilai tindakan konkret, bukan semboyan. Ketika ada konflik kepentingan, gunakan kriteria layanan yang terbuka dan berlaku sama."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Petugas menerima permintaan mendahulukan warga dari daerah asalnya. Ia tetap menggunakan urutan dan kategori prioritas yang diumumkan, misalnya aksesibilitas bagi kelompok rentan sesuai ketentuan layanan."
+      }
+    ],
+    "mistakes": [
+      "Menyamakan loyalitas negara dengan loyalitas pribadi kepada pejabat.",
+      "Mengutamakan kelompok sendiri dengan alasan solidaritas."
+    ],
+    "quiz": {
+      "prompt": "Seorang petugas diminta mendahulukan warga sedaerah. Tindakan paling tepat adalah…",
+      "options": [
+        "Mendahulukannya agar hubungan daerah terjaga.",
+        "Menolak semua warga dari daerah tersebut.",
+        "Mengabaikan permintaan dan meninggalkan loket.",
+        "Menerapkan kriteria antrean dan prioritas layanan yang berlaku bagi semua.",
+        "Meminta imbalan agar adil."
+      ],
+      "answer": 3,
+      "explanation": "Kriteria yang terbuka dan berlaku umum menjaga kepentingan publik tanpa diskriminasi."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "integritas",
+    "title": "Integritas dan konflik kepentingan",
+    "summary": "Kenali risiko hadiah, hubungan pribadi, dan manipulasi laporan.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Integritas berarti konsisten antara prinsip, pernyataan, dan tindakan, termasuk ketika tidak diawasi. Konflik kepentingan muncul ketika kepentingan pribadi berpotensi memengaruhi objektivitas tugas. Potensi konflik perlu ditangani sebelum menimbulkan keputusan yang merugikan."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Pada kasus, tentukan kewajiban jabatan, keuntungan pribadi yang ditawarkan, dan mekanisme pelaporan. Utamakan keterbukaan melalui saluran yang tepat, dokumentasi, dan pemisahan diri dari keputusan bila diperlukan. Jangan menutupi kesalahan untuk menjaga citra tim."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Panitia pengadaan mengetahui salah satu peserta adalah perusahaan keluarganya. Langkah yang bertanggung jawab adalah mengungkapkan hubungan tersebut dan mengikuti prosedur penanganan konflik; bukan diam sambil merasa mampu tetap netral."
+      }
+    ],
+    "mistakes": [
+      "Menganggap konflik baru ada setelah menerima uang.",
+      "Mengubah data agar target terlihat tercapai."
+    ],
+    "quiz": {
+      "prompt": "Menemukan kesalahan dalam laporan yang sudah dikirim, kamu sebaiknya…",
+      "options": [
+        "Menyembunyikannya karena tidak ada yang tahu.",
+        "Menghapus bukti penghitungan.",
+        "Melaporkan dan mengusulkan koreksi melalui prosedur yang berlaku.",
+        "Menyalahkan rekan tanpa pemeriksaan.",
+        "Membiarkannya karena target sudah tercapai."
+      ],
+      "answer": 2,
+      "explanation": "Koreksi terbuka melalui prosedur memungkinkan data diperbaiki dan tanggung jawab ditelusuri."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "bela-negara",
+    "title": "Bela negara dalam kehidupan sipil",
+    "summary": "Pahami kontribusi warga melalui tanggung jawab dan kepatuhan hukum.",
+    "minutes": 12,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Bela negara dapat diwujudkan melalui kontribusi sipil sesuai peran dan kemampuan. Dalam pekerjaan, bentuknya antara lain menjaga keberlangsungan pelayanan, melindungi informasi yang menjadi tanggung jawab, dan membantu masyarakat secara tertib. Jangan menyamakan bela negara hanya dengan aktivitas militer."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Bedakan ancaman nyata dari perbedaan pendapat yang sah. Tindakan bertanggung jawab memeriksa informasi, menggunakan saluran pelaporan, serta tidak mengambil alih kewenangan aparat. Dalam keadaan darurat, keselamatan dan koordinasi lebih penting daripada aksi sepihak."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Pegawai menemukan pesan mencurigakan yang meminta data warga. Ia tidak membagikannya, menyimpan bukti seperlunya, dan melapor ke pengelola keamanan informasi sesuai prosedur."
+      }
+    ],
+    "mistakes": [
+      "Menganggap semua kritik sebagai ancaman.",
+      "Menyebarkan informasi belum terverifikasi atas nama kewaspadaan."
+    ],
+    "quiz": {
+      "prompt": "Ketika menerima kabar ancaman yang sumbernya tidak jelas, tindakan awal terbaik adalah…",
+      "options": [
+        "Menyebarkan ke seluruh grup.",
+        "Memeriksa melalui sumber tepercaya dan mengikuti saluran pelaporan yang sesuai.",
+        "Membuka data pribadi orang yang disebut.",
+        "Menghukum orang yang dituduh.",
+        "Mengabaikan seluruh prosedur."
+      ],
+      "answer": 1,
+      "explanation": "Verifikasi mengurangi kepanikan dan pelaporan yang tepat menjaga penanganan tetap sesuai kewenangan."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      },
+      {
+        "title": "UUD NRI Tahun 1945 — JDIH DPR",
+        "url": "https://jdih.dpr.go.id/index/uu1945",
+        "year": null
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "bhinneka",
+    "title": "Bhinneka Tunggal Ika dan persatuan",
+    "summary": "Kelola perbedaan dengan hak dan kesempatan yang setara.",
+    "minutes": 12,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Persatuan tidak mengharuskan semua orang memiliki identitas dan kebiasaan yang sama. Fokus belajar adalah membedakan kerja sama dalam keberagaman dari penyeragaman yang meniadakan hak. Dalam pelayanan, kriteria yang relevan adalah kebutuhan layanan dan ketentuan yang berlaku."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Telaah apakah kebijakan memberikan akses yang layak, menampung kebutuhan yang dapat diakomodasi, dan memakai alasan objektif. Perlakuan adil tidak selalu berarti perlakuan identik; kebutuhan aksesibilitas dapat memerlukan penyesuaian."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Tim menjadwalkan kegiatan bersama. Alih-alih mengejek praktik ibadah seorang anggota, tim mencari waktu yang memungkinkan pekerjaan tetap selesai dan anggota dapat menjalankan kewajibannya."
+      }
+    ],
+    "mistakes": [
+      "Mengira toleransi berarti semua perbedaan harus dihapus.",
+      "Menjadikan stereotip sebagai dasar pembagian tugas."
+    ],
+    "quiz": {
+      "prompt": "Pembagian tugas yang mendukung persatuan sebaiknya didasarkan pada…",
+      "options": [
+        "Stereotip suku.",
+        "Kedekatan pribadi.",
+        "Kesamaan keyakinan.",
+        "Kompetensi, kebutuhan tugas, dan kesempatan yang adil.",
+        "Asal daerah mayoritas."
+      ],
+      "answer": 3,
+      "explanation": "Dasar yang terkait pekerjaan mengurangi diskriminasi dan membantu tim mencapai tujuan bersama."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      },
+      {
+        "title": "UUD NRI Tahun 1945 — JDIH DPR",
+        "url": "https://jdih.dpr.go.id/index/uu1945",
+        "year": null
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TWK",
+    "slug": "bahasa-indonesia",
+    "title": "Bahasa Indonesia: gagasan dan kalimat efektif",
+    "summary": "Latih pemahaman bacaan serta penyampaian informasi yang jelas.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Tentukan gagasan utama dengan menanyakan pesan yang merangkum seluruh paragraf. Kalimat penjelas memberi rincian, contoh, atau alasan. Jangan otomatis menganggap kalimat pertama sebagai gagasan utama; periksa hubungan antarkalimat."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Untuk kalimat efektif, cek subjek dan predikat, ketepatan hubungan makna, serta kata yang berulang tanpa fungsi. Sunting tanpa mengubah informasi. Bedakan fakta dalam bacaan dari kesimpulan yang menambahkan asumsi di luar teks."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Kalimat 'Para peserta-peserta diminta untuk segera masuk ke dalam ruangan' dapat dipadatkan menjadi 'Para peserta diminta segera masuk ruangan.' Pengulangan penanda jamak dihilangkan, sementara pesan tetap sama."
+      }
+    ],
+    "mistakes": [
+      "Memilih ringkasan yang terlalu sempit.",
+      "Menambahkan kesimpulan yang tidak didukung bacaan."
+    ],
+    "quiz": {
+      "prompt": "Kalimat yang paling hemat dan jelas adalah…",
+      "options": [
+        "Para peserta-peserta segera masuk.",
+        "Bagi para peserta diharapkan segera masuk.",
+        "Peserta diminta segera masuk ruangan.",
+        "Semua para peserta-peserta masuk.",
+        "Adalah peserta untuk segera masuk."
+      ],
+      "answer": 2,
+      "explanation": "Kalimat ketiga memiliki susunan yang jelas dan tidak memakai penanda jamak berulang."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "analogi",
+    "title": "Analogi verbal",
+    "summary": "Temukan hubungan pasangan kata, bukan kemiripan topiknya.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Ubah pasangan awal menjadi kalimat hubungan. Hubungan dapat berupa alat-fungsi, bagian-keseluruhan, profesi-objek, atau sebab-akibat. Arah hubungan harus dipertahankan. Dua pasangan yang berada dalam bidang sama belum tentu mempunyai relasi yang sama."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Uji pilihan dengan kalimat hubungan yang sama tanpa mengganti makna kata. Jika beberapa pilihan masuk akal, pilih relasi yang paling spesifik dan konsisten. Hindari asosiasi bebas."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "'Kompas : arah' berarti kompas merupakan alat untuk menunjukkan arah. Pasangan 'termometer : suhu' mempertahankan relasi alat dengan besaran yang ditunjukkan, sedangkan 'dokter : rumah sakit' menyatakan profesi dan tempat."
+      }
+    ],
+    "mistakes": [
+      "Menyamakan pasangan hanya karena keduanya bertema sama.",
+      "Membalik arah hubungan."
+    ],
+    "quiz": {
+      "prompt": "Kompas : arah = termometer : …",
+      "options": [
+        "Udara",
+        "Suhu",
+        "Kesehatan",
+        "Panas matahari",
+        "Angin"
+      ],
+      "answer": 1,
+      "explanation": "Kompas menunjukkan arah, sedangkan termometer menunjukkan suhu. Hubungan keduanya alat dan besaran/informasi yang ditunjukkan."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "silogisme",
+    "title": "Silogisme dan kesimpulan logis",
+    "summary": "Tarik kesimpulan yang pasti mengikuti premis.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Bedakan kuantor semua, sebagian, dan tidak ada. Dari 'semua A adalah B' tidak otomatis berlaku 'semua B adalah A'. Dalam soal, gunakan informasi premis meskipun isi kalimatnya tidak sesuai pengalaman sehari-hari; yang diuji adalah hubungan logisnya."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Gambarkan himpunan atau tulis rantai implikasi. Kesimpulan yang benar harus berlaku pada setiap kemungkinan susunan yang memenuhi premis. Jika hanya mungkin benar pada sebagian susunan, kesimpulan itu belum pasti."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Semua arsip digital tersimpan di server. Semua yang tersimpan di server dicadangkan. Maka semua arsip digital dicadangkan. Jangan menyimpulkan bahwa semua yang dicadangkan pasti arsip digital."
+      }
+    ],
+    "mistakes": [
+      "Membalik implikasi.",
+      "Menganggap 'sebagian' berarti semua atau tidak ada."
+    ],
+    "quiz": {
+      "prompt": "Semua A adalah B. Semua B adalah C. Kesimpulan yang pasti benar adalah…",
+      "options": [
+        "Semua C adalah A.",
+        "Tidak ada A yang C.",
+        "Semua A adalah C.",
+        "Semua C adalah B.",
+        "Sebagian B pasti bukan C."
+      ],
+      "answer": 2,
+      "explanation": "Rantai A termasuk B dan B termasuk C memastikan setiap A termasuk C; arah sebaliknya tidak dijamin."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "analitis",
+    "title": "Penalaran analitis dan urutan",
+    "summary": "Ubah batasan cerita menjadi tabel kemungkinan.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Pisahkan objek, posisi, dan hubungan yang disebutkan. Tuliskan 'lebih dulu', 'tepat sebelum', 'tidak bersebelahan', serta batas waktu dengan simbol berbeda. Informasi 'sebelum' tidak selalu berarti 'tepat sebelum'."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Mulai dari batasan paling ketat, letakkan pasangan atau posisi tetap, lalu uji pilihan terhadap semua syarat. Jangan menebak urutan lengkap bila pertanyaan hanya meminta satu hubungan yang pasti."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Rina hadir sebelum Budi. Budi hadir sebelum Citra. Dengan tiga orang tersebut, Rina paling awal dan Citra paling akhir. Jika ditambah orang keempat tanpa batasan lain, hubungan Rina-Budi-Citra tetap berlaku tetapi posisi absolut dapat berubah."
+      }
+    ],
+    "mistakes": [
+      "Mengubah 'sebelum' menjadi 'tepat sebelum'.",
+      "Melupakan syarat negatif."
+    ],
+    "quiz": {
+      "prompt": "A sebelum B, dan B sebelum C. Urutan yang memenuhi kedua syarat adalah…",
+      "options": [
+        "C–B–A",
+        "B–A–C",
+        "A–C–B",
+        "A–B–C",
+        "B–C–A"
+      ],
+      "answer": 3,
+      "explanation": "A harus mendahului B, dan B mendahului C. Hanya A–B–C memenuhi keduanya."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "deret-angka",
+    "title": "Deret angka dan pola bertingkat",
+    "summary": "Cari aturan sederhana yang konsisten untuk seluruh deret.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Periksa selisih, rasio, selisih bertingkat, dan pola selang-seling. Jangan berhenti pada aturan yang hanya cocok untuk dua suku pertama. Pola yang baik menjelaskan semua suku yang tersedia dengan langkah konsisten."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Hitung selisih antarsuku. Jika selisih berubah teratur, uji perubahan selisih. Jika tidak, pisahkan suku posisi ganjil dan genap. Pada soal pilihan ganda, gunakan opsi untuk memeriksa kelanjutan pola, bukan untuk membenarkan pola yang tidak konsisten."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Deret 3, 7, 13, 21 memiliki selisih 4, 6, 8. Selisih bertambah 2, sehingga selisih berikutnya 10 dan suku berikutnya 31."
+      }
+    ],
+    "mistakes": [
+      "Memaksakan operasi berbeda tanpa aturan.",
+      "Mengabaikan kemungkinan dua deret berselang-seling."
+    ],
+    "quiz": {
+      "prompt": "Suku berikutnya dari 3, 7, 13, 21, … adalah…",
+      "options": [
+        "27",
+        "29",
+        "30",
+        "31",
+        "33"
+      ],
+      "answer": 3,
+      "explanation": "Selisihnya 4, 6, 8, lalu 10. Jadi 21 + 10 = 31."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "aritmetika",
+    "title": "Aritmetika, pecahan, dan persen",
+    "summary": "Kuasai operasi dasar serta perubahan persentase.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Kerjakan operasi dengan memperhatikan urutan: tanda kurung, pangkat, perkalian/pembagian, lalu penjumlahan/pengurangan. Untuk pecahan, samakan penyebut saat menjumlahkan, tetapi jangan menjumlahkan penyebut."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Persentase adalah bagian per seratus. Tentukan selalu dasar persennya. Kenaikan dan penurunan persentase berurutan memakai dasar yang berubah, sehingga tidak boleh langsung dijumlahkan atau dikurangkan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Harga 200 naik 10% menjadi 220, kemudian turun 10% dari 220 menjadi 198. Hasilnya bukan kembali ke 200, karena penurunan memakai dasar 220."
+      }
+    ],
+    "mistakes": [
+      "Menjumlahkan pembilang dan penyebut sekaligus.",
+      "Memakai dasar persen lama pada perubahan berikutnya."
+    ],
+    "quiz": {
+      "prompt": "Harga 200 naik 10%, lalu turun 10%. Harga akhirnya…",
+      "options": [
+        "180",
+        "198",
+        "200",
+        "202",
+        "220"
+      ],
+      "answer": 1,
+      "explanation": "200 × 1,10 × 0,90 = 198. Persentase kedua dihitung terhadap harga setelah kenaikan."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "perbandingan",
+    "title": "Perbandingan dan kuantitas",
+    "summary": "Bedakan hubungan senilai dengan berbalik nilai.",
+    "minutes": 18,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Perbandingan senilai terjadi ketika rasio dua besaran tetap; berbalik nilai terjadi ketika hasil kalinya tetap dalam kondisi yang diasumsikan. Sebelum memakai rumus, sebutkan apa yang tetap: total pekerjaan, jarak, atau biaya per unit."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Tulis satuan pada setiap besaran. Untuk hubungan senilai gunakan faktor pengali yang sama. Untuk pekerjaan dengan produktivitas setara, jumlah pekerja dikali waktu tetap jika volume pekerjaan tidak berubah dan tidak ada hambatan tambahan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Enam pekerja menyelesaikan pekerjaan dalam 10 hari. Jika produktivitas tiap pekerja sama dan pekerjaan dapat dibagi sempurna, totalnya 60 hari-orang. Sepuluh pekerja memerlukan 6 hari."
+      }
+    ],
+    "mistakes": [
+      "Memperlakukan semua perbandingan sebagai senilai.",
+      "Mengabaikan asumsi produktivitas setara."
+    ],
+    "quiz": {
+      "prompt": "Enam pekerja perlu 10 hari. Dengan produktivitas setara, 10 pekerja perlu…",
+      "options": [
+        "4 hari",
+        "5 hari",
+        "6 hari",
+        "10 hari",
+        "16 hari"
+      ],
+      "answer": 2,
+      "explanation": "Volume pekerjaan tetap: 6 × 10 = 10 × waktu, sehingga waktu = 6 hari."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "soal-cerita",
+    "title": "Soal cerita: kecepatan dan pekerjaan",
+    "summary": "Susun model singkat sebelum menghitung.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Pisahkan informasi yang diketahui, yang ditanya, dan satuannya. Tentukan variabel, lalu buat hubungan matematis sebelum memasukkan angka. Untuk gerak lurus dengan kecepatan tetap, jarak = kecepatan × waktu."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Ubah seluruh waktu ke satuan yang sama. Jika dua objek bergerak saling mendekat, kecepatan relatifnya jumlah kecepatan; jika searah dan saling menyusul, selisih kecepatan. Periksa apakah waktu mulai keduanya sama."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Dua kendaraan berjarak 150 km bergerak saling mendekat dengan kecepatan 40 dan 60 km/jam pada waktu yang sama. Kecepatan mendekat 100 km/jam, sehingga bertemu setelah 1,5 jam."
+      }
+    ],
+    "mistakes": [
+      "Mencampur menit dengan jam.",
+      "Menjumlahkan kecepatan pada kasus menyusul searah."
+    ],
+    "quiz": {
+      "prompt": "Dua kendaraan berjarak 150 km saling mendekat dengan kecepatan 40 dan 60 km/jam. Waktu bertemu…",
+      "options": [
+        "1 jam",
+        "1,25 jam",
+        "1,5 jam",
+        "2 jam",
+        "2,5 jam"
+      ],
+      "answer": 2,
+      "explanation": "Kecepatan relatif 40 + 60 = 100 km/jam. Waktu = 150/100 = 1,5 jam."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TIU",
+    "slug": "figural",
+    "title": "Figural: rotasi, pencerminan, dan pola",
+    "summary": "Lacak perubahan bentuk secara sistematis.",
+    "minutes": 20,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Pisahkan atribut gambar: arah, posisi, jumlah elemen, ukuran, dan arsiran. Rotasi memutar orientasi; pencerminan membalik hubungan kiri-kanan terhadap sumbu tertentu. Keduanya tidak selalu menghasilkan gambar yang sama."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Uji satu atribut setiap kali, lalu gabungkan aturan. Untuk pola berulang, tentukan banyak langkah dalam satu siklus. Pada tampilan gambar nyata, perhatikan penanda asimetris agar rotasi tidak tertukar dengan refleksi."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Panah ↑ diputar 90° searah jarum jam menjadi →, lalu ↓, kemudian ←. Setelah empat putaran 90° kembali ke ↑. Materi ini memakai simbol sederhana; penguasaan figural penuh tetap memerlukan variasi gambar."
+      }
+    ],
+    "mistakes": [
+      "Mengabaikan arah putaran.",
+      "Memperhatikan bentuk luar tetapi melupakan arsiran atau jumlah elemen."
+    ],
+    "quiz": {
+      "prompt": "Panah ↑ diputar 90° searah jarum jam. Hasilnya…",
+      "options": [
+        "↑",
+        "←",
+        "↓",
+        "→",
+        "↖"
+      ],
+      "answer": 3,
+      "explanation": "Dari atas, putaran searah jarum jam seperempat lingkaran mengarah ke kanan."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "pelayanan-publik",
+    "title": "Pelayanan publik dan penyelesaian keluhan",
+    "summary": "Utamakan kebutuhan warga melalui layanan yang tertib dan adil.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Dalam kasus pelayanan, identifikasi kebutuhan warga, standar layanan, dan batas kewenangan petugas. Respons yang baik mendengarkan masalah, memberi informasi yang dapat ditindaklanjuti, dan menjaga akses tanpa imbalan pribadi."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Bandingkan pilihan berdasarkan manfaat nyata, kepatuhan prosedur, empati, dan tindak lanjut. Sikap ramah saja belum cukup jika masalah tidak dibantu. Sebaliknya, memintas seluruh prosedur dapat menimbulkan ketidakadilan dan risiko baru."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Seorang warga tidak memahami kekurangan berkas. Petugas menjelaskan bagian yang kurang dengan bahasa sederhana, memberi daftar langkah berikutnya, dan memastikan warga mengetahui kanal bantuan yang tersedia."
+      }
+    ],
+    "mistakes": [
+      "Menyamakan pelayanan baik dengan selalu mengabulkan semua permintaan.",
+      "Melempar masalah tanpa petunjuk tindak lanjut."
+    ],
+    "quiz": {
+      "prompt": "Warga bingung karena berkasnya kurang. Respons paling membantu adalah…",
+      "options": [
+        "Menyuruh pulang tanpa penjelasan.",
+        "Mendahulukan jika membayar.",
+        "Menjelaskan kekurangan dan langkah perbaikannya dengan sopan.",
+        "Menyalahkan warga di depan antrean.",
+        "Menerima berkas tidak lengkap tanpa pemeriksaan."
+      ],
+      "answer": 2,
+      "explanation": "Penjelasan yang jelas dan langkah perbaikan menggabungkan empati dengan ketertiban layanan. Ini contoh pembelajaran, bukan bobot resmi TKP."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "jejaring-kerja",
+    "title": "Jejaring kerja dan kolaborasi",
+    "summary": "Bangun koordinasi dengan pembagian tanggung jawab yang jelas.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Kolaborasi menuntut pertukaran informasi yang relevan, kejelasan peran, dan akuntabilitas hasil. Jejaring bukan jalan untuk memperoleh perlakuan istimewa atau membocorkan informasi. Hubungan kerja yang baik tetap memiliki batas kewenangan."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Tentukan tujuan bersama dan pihak yang perlu dilibatkan. Saat terjadi hambatan lintas unit, klarifikasi kebutuhan, sepakati penanggung jawab serta tenggat, dan catat tindak lanjut. Eskalasi diperlukan bila masalah melampaui kewenangan, bukan sebagai pengganti semua komunikasi."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Dua unit saling menunggu dokumen. Anggota tim mengadakan koordinasi singkat, mencocokkan daftar dokumen, menetapkan siapa mengirim apa dan kapan, lalu memantau kesepakatan."
+      }
+    ],
+    "mistakes": [
+      "Mengambil seluruh pekerjaan tanpa koordinasi.",
+      "Mengandalkan kedekatan untuk memintas prosedur."
+    ],
+    "quiz": {
+      "prompt": "Tugas lintas unit terlambat karena peran tidak jelas. Langkah paling konstruktif…",
+      "options": [
+        "Menyalahkan unit lain di grup besar.",
+        "Mengklarifikasi pembagian peran dan tenggat bersama unit terkait.",
+        "Menunggu tanpa komunikasi.",
+        "Mengerjakan diam-diam tanpa memberi tahu siapa pun.",
+        "Mengubah tenggat sendiri tanpa persetujuan."
+      ],
+      "answer": 1,
+      "explanation": "Koordinasi yang konkret menyelesaikan sumber hambatan sekaligus menjaga tanggung jawab bersama."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "sosial-budaya",
+    "title": "Sosial budaya dan komunikasi inklusif",
+    "summary": "Hindari stereotip dan sesuaikan komunikasi dengan kebutuhan.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Kepekaan sosial budaya berarti memahami bahwa pengalaman, bahasa, dan kebutuhan orang berbeda. Nilai tindakan berdasarkan perilaku dan kebutuhan aktual, bukan dugaan tentang kelompoknya. Komunikasi inklusif mengutamakan penghormatan dan kejelasan."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Jika terjadi salah paham, klarifikasi secara sopan, dengarkan kebutuhan, dan sepakati cara berkomunikasi yang efektif. Hindari lelucon yang merendahkan identitas. Bila penyesuaian layanan diperlukan, lakukan sesuai kewenangan dan kebutuhan yang dapat dijelaskan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Warga sulit memahami istilah administratif. Petugas memakai bahasa sederhana dan memeriksa pemahaman, tanpa menyimpulkan bahwa latar budaya warga membuatnya tidak mampu."
+      }
+    ],
+    "mistakes": [
+      "Menggeneralisasi sifat seseorang dari identitas kelompok.",
+      "Menganggap penggunaan istilah rumit selalu menunjukkan profesionalisme."
+    ],
+    "quiz": {
+      "prompt": "Rekan baru memiliki cara komunikasi berbeda. Sikap paling tepat…",
+      "options": [
+        "Mengejek aksennya agar cepat menyesuaikan.",
+        "Mengecualikannya dari diskusi.",
+        "Menduga kemampuannya rendah.",
+        "Mengklarifikasi maksud dengan hormat dan menyepakati cara koordinasi.",
+        "Meminta semua orang menghindarinya."
+      ],
+      "answer": 3,
+      "explanation": "Klarifikasi yang menghormati individu membantu kerja sama tanpa menjadikan perbedaan sebagai dasar stereotip."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "teknologi-informasi",
+    "title": "TIK dan keamanan informasi",
+    "summary": "Gunakan teknologi untuk membantu pekerjaan sambil melindungi data.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Penggunaan teknologi yang baik memperhatikan manfaat, kemampuan pengguna, keamanan, dan tanggung jawab atas data. Tidak semua aplikasi yang praktis boleh dipakai untuk dokumen sensitif. Perhatikan akses minimum yang diperlukan dan kanal resmi yang disetujui."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Pada insiden, hindari memperluas kebocoran. Simpan bukti sesuai prosedur, laporkan ke pihak berwenang di organisasi, dan ikuti penanganan yang ditetapkan. Jangan membagikan kata sandi untuk mempercepat pekerjaan."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Rekan meminta password akunmu agar bisa membantu memasukkan data. Alih-alih memberikannya, koordinasikan pemberian akses atas nama rekan melalui pengelola sistem dengan hak yang sesuai."
+      }
+    ],
+    "mistakes": [
+      "Menggunakan akun bersama tanpa penelusuran pelaku.",
+      "Mengunggah dokumen sensitif ke layanan sembarang."
+    ],
+    "quiz": {
+      "prompt": "Rekan membutuhkan akses aplikasi untuk membantu pekerjaanmu. Kamu sebaiknya…",
+      "options": [
+        "Memberikan password pribadi.",
+        "Memakai akun orang lain.",
+        "Mengirim data warga ke grup terbuka.",
+        "Meminta akses resmi sesuai peran melalui pengelola sistem.",
+        "Menonaktifkan pengamanan aplikasi."
+      ],
+      "answer": 3,
+      "explanation": "Akses resmi per pengguna menjaga kewenangan dan memungkinkan aktivitas ditelusuri."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "profesionalisme",
+    "title": "Profesionalisme, adaptasi, dan hasil kerja",
+    "summary": "Kelola prioritas, mutu, serta perubahan dengan tanggung jawab.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Profesionalisme terlihat pada pemenuhan tanggung jawab, mutu pekerjaan, dan keterbukaan terhadap perbaikan. Saat ada perubahan, pahami tujuannya dan kebutuhan keterampilan baru. Kecepatan perlu diimbangi ketelitian dan komunikasi risiko."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Petakan urgensi, dampak, serta tenggat. Jika kapasitas tidak cukup, komunikasikan pilihan prioritas dengan atasan atau tim, bukan diam sampai terlambat. Saat melakukan kesalahan, perbaiki dan identifikasi penyebab agar tidak berulang."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Dua tugas penting memiliki tenggat berdekatan. Pegawai memperkirakan waktu, menjelaskan konflik prioritas, mengusulkan pembagian pekerjaan atau urutan pengerjaan, lalu mengonfirmasi kesepakatan."
+      }
+    ],
+    "mistakes": [
+      "Menjanjikan semua tugas selesai tanpa menghitung kapasitas.",
+      "Mengutamakan tampilan laporan daripada mutu hasil."
+    ],
+    "quiz": {
+      "prompt": "Perubahan aplikasi kerja membuatmu belum mahir. Langkah terbaik…",
+      "options": [
+        "Menolak semua perubahan.",
+        "Belajar fitur yang diperlukan, meminta bantuan yang tepat, dan tetap menjaga mutu kerja.",
+        "Menyerahkan akunmu kepada orang lain.",
+        "Mengabaikan tugas sampai aplikasi diganti.",
+        "Mengaku mahir lalu memasukkan data sembarangan."
+      ],
+      "answer": 1,
+      "explanation": "Belajar terarah dan koordinasi memungkinkan adaptasi tanpa mengorbankan tanggung jawab."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  },
+  {
+    "subject": "TKP",
+    "slug": "antiradikalisme",
+    "title": "Antiradikalisme: toleransi dan penolakan kekerasan",
+    "summary": "Tanggapi ajakan kekerasan tanpa melakukan diskriminasi.",
+    "minutes": 15,
+    "sections": [
+      {
+        "title": "Konsep inti",
+        "text": "Fokus materi adalah menolak kekerasan, pemaksaan, dan tindakan yang merusak kehidupan bersama. Bedakan perilaku berisiko yang dapat dibuktikan dari identitas, agama, asal daerah, atau perbedaan pendapat seseorang. Penilaian harus berlandaskan tindakan dan informasi yang dapat dipertanggungjawabkan."
+      },
+      {
+        "title": "Cara menalar",
+        "text": "Jangan ikut menyebarkan ajakan kekerasan atau melakukan persekusi. Gunakan kanal pelaporan yang sesuai bila terdapat ancaman nyata, serta tetap lindungi hak dan keselamatan orang lain. Hindari kesimpulan berdasarkan potongan informasi tanpa konteks."
+      },
+      {
+        "title": "Contoh dan pembahasan",
+        "text": "Pesan grup mengajak menyerang orang karena identitasnya. Respons yang bertanggung jawab menolak ajakan itu, tidak menyebarkannya, dan melaporkan ancaman konkret melalui jalur yang tepat."
+      }
+    ],
+    "mistakes": [
+      "Menyamakan semua perbedaan pendapat dengan ancaman.",
+      "Melakukan persekusi sebagai respons terhadap dugaan."
+    ],
+    "quiz": {
+      "prompt": "Di grup kerja muncul ajakan melakukan kekerasan terhadap kelompok tertentu. Respons terbaik…",
+      "options": [
+        "Mendukung agar dianggap kompak.",
+        "Menyebarkan agar lebih banyak yang tahu tanpa konteks.",
+        "Menolak ajakan dan melaporkan ancaman konkret melalui saluran yang tepat.",
+        "Membalas dengan ancaman serupa.",
+        "Membagikan alamat pribadi pihak yang dituduh."
+      ],
+      "answer": 2,
+      "explanation": "Penolakan kekerasan dan pelaporan yang tepat menjaga keselamatan tanpa melakukan diskriminasi atau tindakan main hakim sendiri."
+    },
+    "references": [
+      {
+        "title": "Cakupan SKD BKN 2021",
+        "url": "https://www.bkn.go.id/wp-content/uploads/2021/09/Pengumuman-Jadwal-SKD-CPNS-BKN-2021.pdf",
+        "year": 2021
+      },
+      {
+        "title": "Cakupan SKD BKN 2024",
+        "url": "https://www.bkn.go.id/unggahan/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+        "year": 2024
+      }
+    ],
+    "content_kind": "original_learning",
+    "review_status": "Belum ditelaah ahli",
+    "scope_years": [
+      2021,
+      2024
+    ]
+  }
+]

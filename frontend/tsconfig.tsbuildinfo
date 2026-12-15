@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/auth.tsx","./src/dashboard.tsx","./src/learningsources.tsx","./src/materialanalysis.tsx","./src/materials.tsx","./src/participants.tsx","./src/profileform.tsx","./src/questionfigures.tsx","./src/tryouts.tsx","./src/workedexamples.tsx","./src/api.ts","./src/main.tsx","./src/tryouttypes.ts","./src/types.ts","./vite.config.ts"],"version":"5.9.3"}

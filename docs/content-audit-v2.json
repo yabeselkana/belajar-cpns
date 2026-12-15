@@ -1,0 +1,3092 @@
+{
+  "version": "reasoning-v2",
+  "items": 330,
+  "materials": 21,
+  "automated_model_checks": 99,
+  "tkp_best_uniquely_longest": 12,
+  "tkp_best_length_ranks": {
+    "0": 6,
+    "1": 51,
+    "2": 42,
+    "3": 24,
+    "4": 12
+  },
+  "limitations": "Internal source/proof review, not expert, psychometric, original-exam or official TKP-key certification.",
+  "items_audit": [
+    {
+      "id": "TWK-01-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-02-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-03-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-04-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-05-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-06-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-07-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-08-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-09-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-10-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-11-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-12-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-13-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-14-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-15-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-16-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-17-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-18-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-19-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-20-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-21-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-22-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-23-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-24-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-25-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-26-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-27-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-28-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-29-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-30-1",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TIU-01-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-02-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-03-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-04-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-05-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-06-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-07-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-08-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-09-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-10-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-11-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-12-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-13-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-14-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-15-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "three domain counterexamples"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-16-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-17-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-18-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-19-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-20-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-21-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-22-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-23-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-24-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-25-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-26-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all displayed schedules checked against every constraint"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-27-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all 720 task permutations"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-28-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all three-member selections"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-29-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-30-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-31-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-32-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-33-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-34-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-35-1",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TKP-01-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-02-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-03-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-04-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-05-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-06-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-07-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-08-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-09-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-10-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-11-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-12-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-13-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-14-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-15-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-16-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-17-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-18-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-19-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-20-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-21-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-22-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-23-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-24-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-25-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-26-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-27-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-28-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-29-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-30-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-31-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-32-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-33-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-34-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-35-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-36-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-37-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-38-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-39-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-40-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-41-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-42-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-43-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-44-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-45-1",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-01-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-02-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-03-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-04-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-05-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-06-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-07-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-08-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-09-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-10-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-11-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-12-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-13-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-14-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-15-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-16-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-17-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-18-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-19-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-20-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-21-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-22-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-23-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-24-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-25-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-26-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-27-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-28-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-29-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-30-2",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TIU-01-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-02-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-03-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-04-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-05-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-06-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-07-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-08-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-09-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-10-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-11-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-12-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-13-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-14-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-15-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "three domain counterexamples"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-16-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-17-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-18-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-19-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-20-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-21-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-22-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-23-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-24-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-25-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-26-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all displayed schedules checked against every constraint"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-27-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all 720 task permutations"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-28-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all three-member selections"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-29-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-30-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-31-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-32-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-33-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-34-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-35-2",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TKP-01-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-02-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-03-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-04-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-05-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-06-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-07-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-08-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-09-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-10-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-11-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-12-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-13-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-14-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-15-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-16-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-17-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-18-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-19-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-20-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-21-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-22-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-23-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-24-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-25-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-26-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-27-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-28-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-29-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-30-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-31-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-32-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-33-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-34-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-35-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-36-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-37-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-38-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-39-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-40-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-41-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-42-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-43-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-44-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-45-2",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-01-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-02-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-03-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-04-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-05-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-06-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-07-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-08-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-09-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-10-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-11-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-12-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-13-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-14-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-15-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-16-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-17-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-18-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-19-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TWK-20-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-21-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-22-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-23-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-24-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://ejaan.kemendikdasmen.go.id/eyd/"
+    },
+    {
+      "id": "TWK-25-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-26-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-27-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-28-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-29-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TWK-30-3",
+      "subject": "TWK",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TIU-01-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-02-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-03-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-04-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-05-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-06-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-07-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-08-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-09-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-10-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-11-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-12-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-13-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-14-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-15-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "three domain counterexamples"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-16-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-17-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-18-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-19-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-20-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent exact rational arithmetic"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-21-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-22-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-23-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-24-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-25-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "exhaustive finite Boolean/set models"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-26-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all displayed schedules checked against every constraint"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-27-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all 720 task permutations"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-28-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "all three-member selections"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-29-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-30-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "argument reviewed; no automated proof of natural-language semantics"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/33375/1/FRAMEWORK%20ASESMEN%20KOMPETENSI%20MINIMUM.pdf"
+    },
+    {
+      "id": "TIU-31-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-32-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-33-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-34-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TIU-35-3",
+      "subject": "TIU",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation",
+        "independent feature target: rotation/count/fill"
+      ],
+      "source": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+    },
+    {
+      "id": "TKP-01-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-02-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-03-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-04-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-05-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-06-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-07-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-08-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf"
+    },
+    {
+      "id": "TKP-09-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-10-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-11-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-12-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-13-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-14-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-15-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-16-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-17-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-18-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-19-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-20-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-21-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-22-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-23-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-24-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-25-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-26-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-27-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-28-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-29-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-30-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-31-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-32-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-33-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-34-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-35-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-36-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-37-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    },
+    {
+      "id": "TKP-38-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-39-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-40-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-41-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-42-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-43-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-44-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf"
+    },
+    {
+      "id": "TKP-45-3",
+      "subject": "TKP",
+      "content_version": "reasoning-v2",
+      "methods": [
+        "source-linked editorial review; not independent expert validation"
+      ],
+      "source": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf"
+    }
+  ]
+}
